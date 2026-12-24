@@ -1,0 +1,6 @@
+{
+  "package": "mark-as-watched",
+  "files": ["src", "icons"],
+  "minimumChromeVersion": "111",
+  "chromeWebStoreId": ""
+}
